@@ -1,7 +1,7 @@
+
 # Gestion des tâches
 
-Application web permettant d'ajouter des tâches,
-de les afficher et de les marquer comme terminées.
+Application web permettant d'ajouter des tâches, de les afficher et de les marquer comme terminées.
 
 ## Répartition de l'équipe
 
@@ -18,7 +18,6 @@ de les afficher et de les marquer comme terminées.
 - Afficher les tâches
 - Marquer une tâche comme terminée
 - Afficher le nombre de tâches restantes
-
 
 ## Intégration continue (CI)
 
@@ -47,3 +46,9 @@ docker compose up -d --build
 L'application sera accessible à l'adresse :
 
 http://localhost:8080
+
+### Arrêter les services Docker Compose
+
+```bash
+docker compose down
+```
