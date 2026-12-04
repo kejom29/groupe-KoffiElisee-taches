@@ -1,3 +1,4 @@
+# Pipeline de verification automatique du projet
 name: CI Liste de taches
 
 on: [push, pull_request]
