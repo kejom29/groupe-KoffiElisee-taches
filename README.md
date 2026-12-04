@@ -11,3 +11,10 @@ de les afficher et de les marquer comme terminées.
 | M2 | CSS - style.css |
 | M3 | JavaScript - script.js |
 | M4 | Intégration - README.md |
+
+## Fonctionnalités
+
+- Ajouter une tâche
+- Afficher les tâches
+- Marquer une tâche comme terminée
+- Afficher le nombre de tâches restantes
