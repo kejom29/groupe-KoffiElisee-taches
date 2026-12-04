@@ -18,3 +18,32 @@ de les afficher et de les marquer comme terminées.
 - Afficher les tâches
 - Marquer une tâche comme terminée
 - Afficher le nombre de tâches restantes
+
+
+## Intégration continue (CI)
+
+![CI](https://github.com/kejom29/groupe-KoffiElisee-taches/actions/workflows/ci.yml/badge.svg)
+
+## Utilisation avec Docker
+
+### Construire l'image Docker
+
+```bash
+docker build -t test-taches .
+```
+
+### Lancer le conteneur
+
+```bash
+docker run --rm -d -p 8081:80 test-taches
+```
+
+### Lancer avec Docker Compose
+
+```bash
+docker compose up -d --build
+```
+
+L'application sera accessible à l'adresse :
+
+http://localhost:8080

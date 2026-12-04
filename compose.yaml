@@ -1,0 +1,7 @@
+# Fichier compose.yaml
+services:
+  web:
+    build: .
+    container_name: taches-web
+    ports:
+      - "8080:80"
